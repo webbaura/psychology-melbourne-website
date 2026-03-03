@@ -1,0 +1,242 @@
+{
+  "business": {
+    "name": "Psychology Melbourne",
+    "tagline": "The right psychologist for you — matched, not assigned.",
+    "description": "Melbourne psychologists offering counselling, psychological testing, online therapy, group programs, and workplace wellbeing support. Book online today.",
+    "industry": "health",
+    "location": "Melbourne, VIC",
+    "phone": "1300 161 639",
+    "address": {
+      "city": "Melbourne, VIC",
+      "country": "AU"
+    }
+  },
+  "philosophy": "Good psychology isn't one-size-fits-all. We match each person to the right clinician, the right format, and the right approach — because the fit between a client and their psychologist is often what makes the difference.",
+  "seo": {
+    "siteUrl": "https://www.psychologymelbourne.com.au/",
+    "keywords": [
+      "psychologist Melbourne",
+      "counselling Melbourne",
+      "online counselling Melbourne",
+      "psychological testing Melbourne",
+      "employee assistance program Melbourne",
+      "group therapy Melbourne",
+      "mental health checks Melbourne",
+      "psychological reports Melbourne"
+    ]
+  },
+  "social": {
+    "instagram": "",
+    "linkedin": "",
+    "facebook": ""
+  },
+  "services": [
+    {
+      "icon": "🧠",
+      "title": "Counselling Services",
+      "description": "One-on-one sessions with a qualified psychologist, matched to your needs and goals. Whether you're navigating anxiety, relationships, trauma, or life transitions, we connect you with the right clinician — not just the next available one."
+    },
+    {
+      "icon": "💻",
+      "title": "Online Counselling",
+      "description": "The same quality of care, accessible from wherever you are. Online sessions are available for individuals across Melbourne and beyond — flexible scheduling, no commute, no compromise on support."
+    },
+    {
+      "icon": "📋",
+      "title": "Psychological Testing & Assessments",
+      "description": "Comprehensive assessments carried out by our specialist testing team, covering cognitive function, learning difficulties, ADHD, autism, and more. Grounded in clinical rigour, with clear outcomes you can actually act on."
+    },
+    {
+      "icon": "📄",
+      "title": "Psychological Reports",
+      "description": "Professionally prepared reports for legal, educational, workplace, and medical purposes. Written to the standard required — clear, thorough, and delivered with the context you need to understand them."
+    },
+    {
+      "icon": "👥",
+      "title": "Group Therapy & Short Courses",
+      "description": "Structured programs led by experienced group facilitators, covering topics like stress, self-esteem, social anxiety, and more. A cost-effective, connection-focused alternative or complement to individual therapy."
+    },
+    {
+      "icon": "🏢",
+      "title": "Employee Assistance Program (EAP)",
+      "description": "Confidential psychological support for employees, backed by a team experienced in workplace wellbeing. We work with organisations across Melbourne to provide timely, meaningful mental health care — not just a helpline."
+    }
+  ],
+  "pages": {
+    "home": {
+      "hero": {
+        "headline": "Melbourne Psychology That Actually Fits",
+        "subheadline": "Finding the right psychologist matters as much as finding any psychologist. Our Psychologist Matching Session connects you with the right person for your situation — so you can get started with confidence, not guesswork.",
+        "cta": "Book a Matching Session"
+      },
+      "services_section": {
+        "label": "WHAT WE OFFER",
+        "heading": "Support that goes where you need it",
+        "subheading": "From one-on-one counselling and psychological testing to group programs and workplace wellbeing — we have specialist teams across every area of psychological care."
+      },
+      "sections": [
+        {
+          "type": "social_proof",
+          "label": "TRUSTED BY MELBURNIANS",
+          "heading": "Reviewed by over 70 clients on Google",
+          "body": "With 70 Google reviews and a growing community of clients across Melbourne, we've built our reputation one session at a time. Real people, real outcomes — and a team that takes both seriously.",
+          "stat": "3.7 / 5",
+          "stat_label": "from 70 Google reviews"
+        },
+        {
+          "type": "feature",
+          "label": "OUR APPROACH",
+          "heading": "The Psychologist Matching Session",
+          "body": "Before you commit to a course of treatment, we offer a dedicated Matching Session — a conversation designed to understand what you're looking for and pair you with the psychologist best suited to help. No awkward first appointments with the wrong person. Just a more considered start.",
+          "cta": "Learn how it works"
+        },
+        {
+          "type": "feature",
+          "label": "MENTAL HEALTH CHECKS",
+          "heading": "Not sure where to start? A Mental Health Check can help.",
+          "body": "Sometimes you just want to know where things stand. Our Mental Health Checks give you a clear, professional snapshot of your current wellbeing — and a clear path forward if support is needed.",
+          "cta": "Find out more"
+        },
+        {
+          "type": "teams",
+          "label": "OUR TEAMS",
+          "heading": "Specialists in the areas that matter to you",
+          "body": "Psychology Melbourne is made up of several specialist teams — our Counselling Team, Testing Team, Group Leaders, Corporate Team, and Languages Team — so you're always seen by someone with the right expertise for your situation.",
+          "teams": [
+            "Counselling Team",
+            "Testing Team",
+            "Group Leaders",
+            "Corporate Team",
+            "Languages Team"
+          ]
+        },
+        {
+          "type": "cta_banner",
+          "heading": "Ready to take the first step?",
+          "body": "Book online, call us on 1300 161 639, or send us an email. We'll help you work out the best way forward.",
+          "cta_primary": "Book Online",
+          "cta_secondary": "Contact Us"
+        }
+      ]
+    },
+    "about": {
+      "title": "About Us",
+      "headline": "Psychology Melbourne: a team built around the right fit, not just availability.",
+      "content": "Psychology Melbourne exists because finding a good psychologist in Melbourne can feel harder than it should be. You might book with someone who isn't quite right for your situation, or sit on a waitlist for weeks, or simply not know where to start. We built a practice — and a matching process — designed to solve that.\n\nOur team spans several specialist areas: counselling, psychological testing and assessments, group therapy facilitation, corporate and workplace wellbeing, and multilingual support. That breadth means we can match clients more precisely, rather than routing everyone through the same pathway. Whether you need a formal psychological report, a course of individual therapy, or a structured group program, there's a team here equipped to help.\n\nWith over 70 Google reviews from real clients across Melbourne, we've built our reputation through consistent, considered care. We take referrals from GPs, work with employers through our EAP program, and see clients face-to-face and online. The common thread is a genuine focus on outcomes — for you, not just for the file.",
+      "values": [
+        {
+          "title": "The Right Match",
+          "body": "We don't believe in assigning the next available clinician and hoping for the best. Our Psychologist Matching Session exists because the right fit between client and psychologist changes everything — and we've made it a formal part of how we work."
+        },
+        {
+          "title": "Clinical Rigour",
+          "body": "Our assessments, reports, and treatment approaches are held to the standards you'd expect from a specialist practice. We don't cut corners — whether it's a psychological test for a school referral or a report prepared for legal proceedings, the work is done properly."
+        },
+        {
+          "title": "Accessible Care",
+          "body": "Telehealth, group programs, and Medicare-rebatable sessions all exist because good psychological support shouldn't require perfect circumstances to access. We offer multiple formats and funding pathways so fewer people fall through the gaps."
+        }
+      ]
+    },
+    "services": {
+      "headline": "Everything you need under one psychology practice",
+      "subheadline": "Specialist teams covering counselling, testing, group therapy, reports, online sessions, and workplace support — all in Melbourne.",
+      "items": [
+        {
+          "title": "Counselling Services",
+          "description": "Individual sessions with a psychologist matched specifically to your needs — covering anxiety, depression, trauma, relationships, grief, and more. We work with you to set clear goals and track progress that's actually meaningful.",
+          "price": ""
+        },
+        {
+          "title": "Online Counselling",
+          "description": "Flexible video sessions for individuals anywhere in Melbourne (or beyond), with the same clinical quality as in-person care. Ideal for those balancing work, family, or distance — without compromising on the support you receive.",
+          "price": ""
+        },
+        {
+          "title": "Psychological Testing & Assessments",
+          "description": "Specialist assessments for cognitive ability, learning difficulties, ADHD, autism spectrum conditions, and more — conducted by our dedicated testing team. Results are explained clearly so you understand what they mean for you or your child.",
+          "price": ""
+        },
+        {
+          "title": "Psychological Reports",
+          "description": "Professionally written reports prepared to the required standard for educational, legal, workplace, or medical purposes. Our psychologists produce documentation that is thorough, accurate, and stands up to scrutiny.",
+          "price": ""
+        },
+        {
+          "title": "Group Therapy & Short Courses",
+          "description": "Structured, facilitated programs covering topics like social anxiety, stress management, and self-esteem — run by experienced group leaders. A supportive, cost-effective format that many clients find complements or even replaces individual therapy.",
+          "price": ""
+        },
+        {
+          "title": "Employee Assistance Program (EAP)",
+          "description": "Confidential psychological support for employees, delivered by our corporate team with genuine expertise in workplace wellbeing. We partner with organisations to provide timely, appropriate mental health care — not just a generic counselling line.",
+          "price": ""
+        }
+      ]
+    },
+    "portfolio": {
+      "headline": "Psychology Melbourne in Practice",
+      "subheadline": "A look at our spaces, our team, and the environment we've created for clients.",
+      "items": [
+        {
+          "title": "Coming Soon",
+          "description": "We're putting together a closer look at our practice and the work we do.",
+          "url": "#"
+        }
+      ]
+    },
+    "contact": {
+      "headline": "Let's find the right starting point for you",
+      "subheadline": "Book online, call us on 1300 161 639, or send a message — we'll help you work out the best way forward, whether that's a Matching Session, a Mental Health Check, or something else entirely.",
+      "email": "info@psychologymelbourne.com.au",
+      "cta": "Book Online"
+    }
+  },
+  "gallery": {
+    "label": "OUR WORK",
+    "heading": "Psychology Melbourne in action",
+    "subheading": "A look at what we do — real work, real results.",
+    "images": [
+      {
+        "src": "/gallery/01.jpg",
+        "alt": "Psychology Melbourne — photo 1",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/02.jpg",
+        "alt": "Psychology Melbourne — photo 2",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/03.jpg",
+        "alt": "Psychology Melbourne — photo 3",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/04.jpg",
+        "alt": "Psychology Melbourne — photo 4",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/05.jpg",
+        "alt": "Psychology Melbourne — photo 5",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/06.jpg",
+        "alt": "Psychology Melbourne — photo 6",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/07.jpg",
+        "alt": "Psychology Melbourne — photo 7",
+        "caption": ""
+      },
+      {
+        "src": "/gallery/08.jpg",
+        "alt": "Psychology Melbourne — photo 8",
+        "caption": ""
+      }
+    ]
+  }
+}

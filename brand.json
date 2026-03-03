@@ -1,0 +1,89 @@
+{
+  "primary": "#0A0A0A",
+  "secondary": "#111111",
+  "accent": "#10B981",
+  "accentHover": "#10B981",
+  "background": "#0A0A0A",
+  "surface": "#111111",
+  "border": "rgba(255,255,255,0.08)",
+  "muted": "#6B7280",
+  "text": "#F9FAFB",
+  "textMuted": "rgba(249,250,251,0.55)",
+  "white": "#FFFFFF",
+  "design": {
+    "hero_style": "split-left",
+    "nav_style": "solid",
+    "layout_density": "open",
+    "grid_style": "single-col",
+    "type_scale": "large",
+    "visual_weight": "light",
+    "heading_style": "sans-bold",
+    "mood": "minimal",
+    "uses_animation": true,
+    "uses_gradient": false,
+    "cta_style": "centered-light",
+    "should_include_stats": true,
+    "should_include_social_proof": true,
+    "reference_count": 5,
+    "reference_notes": "[Mental Health App for Meditation & Sleep - Headspace]: Headspace uses a warm yellow announcement banner as an immediate trust and value signal, paired with large rounded sans-serif typography that feels approachable rather than clinical. The two-card hero layout cleverly separates the app product from the therapy offering, allowing dual audience targeting without visual confusion. Floating UI mockups and illustrated blob shapes inject playfulness while the high-contrast dark pill CTAs ('Try for $0', 'Check your coverage') drive clear conversion paths.\n[Experience Calm]: Calm employs extreme whitespace and restrained typography to mirror its core product promise of tranquility, letting content breathe rather than compete for attention. The FAQ accordion and testimonial carousel use subtle interactions that reinforce calm motion principles, avoiding jarring transitions. Social proof is woven naturally into the scroll flow rather than isolated in a dedicated block, lending authenticity without visual noise.\n[Hims | Men’s Telehealth for Hair, ED, Weight Loss & Mental Health | Hims]: Hims uses a clean, clinical-yet-approachable aesthetic with bold sans-serif typography and high-quality product/lifestyle photography to destigmatize men's health topics. The asymmetric card grid with hover states creates engagement while promotional banners (20% off) are strategically placed to drive conversion without feeling aggressive. Category-first navigation normalizes sensitive health categories by presenting them matter-of-factly alongside everyday wellness topics.",
+    "reference_urls": [
+      "https://www.headspace.com",
+      "https://www.calm.com",
+      "https://www.hims.com",
+      "https://linear.app",
+      "https://www.notion.so"
+    ],
+    "gallery_photos": [
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/01.jpg",
+        "filename": "01",
+        "alt": "Psychology Melbourne — photo 1",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/02.jpg",
+        "filename": "02",
+        "alt": "Psychology Melbourne — photo 2",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/03.jpg",
+        "filename": "03",
+        "alt": "Psychology Melbourne — photo 3",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/04.jpg",
+        "filename": "04",
+        "alt": "Psychology Melbourne — photo 4",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/05.jpg",
+        "filename": "05",
+        "alt": "Psychology Melbourne — photo 5",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/06.jpg",
+        "filename": "06",
+        "alt": "Psychology Melbourne — photo 6",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/07.jpg",
+        "filename": "07",
+        "alt": "Psychology Melbourne — photo 7",
+        "caption": ""
+      },
+      {
+        "localPath": "/home/jiraiya/agency/builder/places/photos/65/08.jpg",
+        "filename": "08",
+        "alt": "Psychology Melbourne — photo 8",
+        "caption": ""
+      }
+    ],
+    "services_style": "numbered-list",
+    "gallery_style": "masonry"
+  }
+}

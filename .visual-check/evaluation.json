@@ -1,0 +1,52 @@
+{
+  "score": 7,
+  "passes": true,
+  "strengths": [
+    "Dark colour scheme is consistently applied across both pages, creating a cohesive and calm aesthetic appropriate for the health/psychology brief",
+    "Split-left hero layout is correctly implemented with headline on left and visual element on right",
+    "Teal/green accent colour is used effectively on CTAs, creating clear visual hierarchy and action points",
+    "Typography scale shows good weight contrast between headings and body copy",
+    "Services section uses numbered list format cleanly, aiding scannability",
+    "About page philosophy quote block is well-executed with good visual separation",
+    "Footer is structured and consistent across pages"
+  ],
+  "issues": [
+    {
+      "element": "hero",
+      "severity": "high",
+      "issue": "The hero image placeholder contains only a generic 'Psychology' text logo with no real visual content, significantly reducing trust and emotional connection for prospective patients",
+      "fix": "Replace placeholder with a warm, professional image of a consultation setting or calming abstract visual that reinforces trust and human connection"
+    },
+    {
+      "element": "overall",
+      "severity": "high",
+      "issue": "Portfolio/work section titled 'Psychology Melbourne in action' shows broken image placeholders across all 8 grid items, making the site appear unfinished and damaging credibility",
+      "fix": "Populate with real case study imagery, team photos, or testimonial cards, or remove the section entirely until real content is available"
+    },
+    {
+      "element": "typography",
+      "severity": "medium",
+      "issue": "Body copy in the services section appears very small and low contrast against the dark background, potentially failing WCAG accessibility standards",
+      "fix": "Increase body font size to minimum 15–16px and ensure text colour meets at least 4.5:1 contrast ratio against the dark background"
+    },
+    {
+      "element": "hero",
+      "severity": "medium",
+      "issue": "Hero CTA button 'Get started' lacks supporting micro-copy to reduce friction for potentially anxious first-time patients seeking psychological help",
+      "fix": "Add a line beneath the CTA such as 'No commitment — just a conversation' to lower the psychological barrier to clicking"
+    },
+    {
+      "element": "services-section",
+      "severity": "low",
+      "issue": "Services section on homepage is text-dense with no visual differentiation between service items beyond numbered labels, reducing scannability",
+      "fix": "Add subtle divider lines, icons, or hover states to each service row to improve visual separation and interactivity"
+    },
+    {
+      "element": "nav",
+      "severity": "low",
+      "issue": "Navigation is minimal to the point of having only three items, with no indication of current page active state visible in screenshots",
+      "fix": "Add an active state style (underline or teal accent) to the current page nav item to aid orientation"
+    }
+  ],
+  "verdict": "A solid dark-themed foundation with correct layout structure and consistent branding, but broken image placeholders and missing real content significantly undermine the trust-building goal essential for a psychology practice."
+}
